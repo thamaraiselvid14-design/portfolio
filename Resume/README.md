@@ -1,5 +1,3 @@
 # Resume
 
-My latest resume is available here.
-
-The PDF version of my resume will be uploaded to this folder.
+[Click here to view my resume](./Thamarai_Selvi_D_Resume%20(4).pdf)
