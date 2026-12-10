@@ -1,0 +1,761 @@
+{
+  "missions": [
+    {
+      "mission_id": "SL-20260911-001",
+      "timestamp": "2026-09-11T01:15:00",
+      "drone_used": "Rescue Drone",
+      "input_type": "image",
+      "candidate_count": 3,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 92,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 92,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance (Required: 1.70m, Available: ~4.52m × 4.52m)",
+        "✓ No nearby dynamic hazards detected inside perimeter",
+        "✓ Large landing margin relative to drone dimensions"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-002",
+      "timestamp": "2026-09-11T01:22:00",
+      "drone_used": "Heavy Cargo Drone",
+      "input_type": "video",
+      "candidate_count": 3,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 92,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [
+        {
+          "event": "NEW_OBSTACLE",
+          "hazard": "person",
+          "previous_zone": "Zone A",
+          "previous_score": 92,
+          "new_score": 28,
+          "new_recommendation": "Zone B"
+        },
+        {
+          "event": "RECOMMENDATION_CHANGED",
+          "hazard": "person",
+          "previous_zone": "Zone A",
+          "previous_score": 92,
+          "new_score": 28,
+          "new_recommendation": "Zone B"
+        }
+      ],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone B",
+        "score": 86,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance (Required: 4.24m, Available: ~4.52m × 4.52m)",
+        "✓ Clear of dynamic hazards",
+        "✓ Highest ranked safe candidate following Zone A score drop"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-003",
+      "timestamp": "2026-09-11T01:28:00",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 2,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": []
+    },
+    {
+      "mission_id": "SL-20260911-004",
+      "timestamp": "2026-09-11T03:57:01",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-005",
+      "timestamp": "2026-09-11T03:59:04",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-006",
+      "timestamp": "2026-09-11T03:59:41",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-007",
+      "timestamp": "2026-09-11T04:00:25",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-008",
+      "timestamp": "2026-09-11T04:05:30",
+      "drone_used": "Rescue Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-009",
+      "timestamp": "2026-09-11T04:10:45",
+      "drone_used": "Rescue Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-010",
+      "timestamp": "2026-09-11T05:08:14",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-011",
+      "timestamp": "2026-09-11T05:16:24",
+      "drone_used": "Delivery Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-012",
+      "timestamp": "2026-09-11T05:17:21",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-013",
+      "timestamp": "2026-09-11T05:34:27",
+      "drone_used": "Rescue Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-014",
+      "timestamp": "2026-09-11T05:35:13",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-015",
+      "timestamp": "2026-09-11T05:35:50",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-016",
+      "timestamp": "2026-09-11T05:52:33",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-017",
+      "timestamp": "2026-09-11T05:58:10",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-018",
+      "timestamp": "2026-09-11T06:04:26",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 3,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-019",
+      "timestamp": "2026-09-11T06:05:18",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-020",
+      "timestamp": "2026-09-11T06:07:37",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-021",
+      "timestamp": "2026-09-11T06:07:56",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-022",
+      "timestamp": "2026-09-11T06:16:24",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-023",
+      "timestamp": "2026-09-11T06:30:52",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-024",
+      "timestamp": "2026-09-11T06:31:50",
+      "drone_used": "Delivery Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-025",
+      "timestamp": "2026-09-11T07:43:41",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-026",
+      "timestamp": "2026-09-11T08:13:08",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-027",
+      "timestamp": "2026-09-11T08:13:58",
+      "drone_used": "Delivery Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-028",
+      "timestamp": "2026-09-11T08:14:17",
+      "drone_used": "Delivery Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-029",
+      "timestamp": "2026-09-11T08:14:49",
+      "drone_used": "Delivery Drone",
+      "input_type": "image",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-030",
+      "timestamp": "2026-09-11T08:23:49",
+      "drone_used": "Delivery Drone",
+      "input_type": "video",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "obstacle_updates": [],
+      "final_status": "NO_SAFE_ZONE",
+      "final_recommendation": {
+        "zone": null,
+        "score": 45,
+        "status": "NO_SAFE_ZONE"
+      },
+      "top_zone_reasons": [
+        "✕ Insufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✕ Zone area below clearance requirement"
+      ]
+    },
+    {
+      "mission_id": "SL-20260911-031",
+      "timestamp": "2026-09-11T08:32:01",
+      "drone_used": "Delivery Drone",
+      "input_type": "camera",
+      "candidate_count": 4,
+      "initial_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "obstacle_updates": [],
+      "final_status": "RECOMMENDED",
+      "final_recommendation": {
+        "zone": "Zone A",
+        "score": 100,
+        "status": "SAFE"
+      },
+      "top_zone_reasons": [
+        "✓ Sufficient landing clearance",
+        "✓ No nearby dynamic hazards",
+        "✓ Large landing margin"
+      ]
+    }
+  ]
+}
