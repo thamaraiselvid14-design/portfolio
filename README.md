@@ -1,40 +1,75 @@
-# Thamarai Selvi D
+# ⚡ THAMARAI SELVI D
 
-### Aspiring VLSI Engineer | Electronics and Communication Engineering
+### Electronics & Communication Engineering Student | Aspiring VLSI Engineer
 
-Welcome to my GitHub profile! I am an Electronics and Communication Engineering student passionate about VLSI, digital electronics, embedded systems, software development, and innovative technology.
+\<p align="center">   \<a href="[https://thamaraiselvid14-design.github.io/portfolio/](https://thamaraiselvid14-design.github.io/portfolio/)">     \<img src="[https://img.shields.io/badge/🚀\_EXPLORE_MY_PORTFOLIO-Visit_Website-00D9FF?style=for-the-badge](https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-Visit_Website-00D9FF?style=for-the-badge)" />   \</a> \</p>
 
-## 🌐 My Portfolio
-
-🚀 **[Visit My Personal Portfolio](https://thamaraiselvid14-design.github.io/portfolio/)**
-
-Explore my projects, technical skills, internships, certifications, achievements, and resume.
-
-## 🎓 Education
-
-**B.E. Electronics and Communication Engineering**  
-V.S.B. Engineering College, Karur  
-2025–2029 | CGPA: 8.48
-
-## 💻 Technical Skills
-
-- Programming: Java, C, Embedded C
-- Core Subjects: Digital Electronics, Control Systems
-- Interests: VLSI, Embedded Systems, Electronics and Technology
-
-## 🚀 Featured Projects
-
-1. [EV TwinGuard](https://github.com/thamaraiselvid14-design/EV-TwinGuard)
-2. [SafeLand AI](https://github.com/thamaraiselvid14-design/AI-Drone-Landing-Zone-Safety)
-3. [StockSense AI](https://github.com/thamaraiselvid14-design/StockSense-AI)
-4. [AlumniConnect](https://github.com/thamaraiselvid14-design/AluminiConnect)
-
-## 🔗 Connect With Me
-
-- **GitHub:** [thamaraiselvid14-design](https://github.com/thamaraiselvid14-design)
-- **LinkedIn:** [Thamarai Selvi D](https://www.linkedin.com/in/thamarai-selvi-d-403ab2381/)
-- **Email:** thamaraiselvid14@gmail.com
+\<p align="center">   \<i>Building ideas. Exploring technology. Engineering the future.\</i> \</p>
 
 ---
 
-⭐ Thank you for visiting my profile!
+## ◈ ABOUT ME
+
+I am an Electronics and Communication Engineering student interested in exploring the intersection of hardware and software.
+
+My interests include VLSI design, digital electronics, embedded systems, programming, and solving real-world problems through technology.
+
+- 🎓 **Education:** B.E. Electronics and Communication Engineering
+- 🏛️ **College:** V.S.B. Engineering College, Karur
+- 📊 **CGPA:** 8.48
+- 📅 **Duration:** 2025 – 2029
+- 🎯 **Career Goal:** VLSI Engineer
+
+## ◈ TECHNICAL ARSENAL
+
+**Programming**
+
+- Java
+- C
+- Embedded C
+
+**Electronics**
+
+- Digital Electronics
+- Control Systems
+- Embedded Systems
+- VLSI Fundamentals
+
+## ◈ SELECTED PROJECTS
+
+| Project          | Description                                       |
+| ---------------- | ------------------------------------------------- |
+| ⚡ EV TwinGuard   | AI-powered EV battery monitoring and digital twin |
+| 🚁 SafeLand AI   | Computer vision-based drone landing safety        |
+| 📊 StockSense AI | Retail sales and inventory analytics              |
+| 🤝 AlumniConnect | Student and alumni networking platform            |
+
+## ◈ EXPERIENCE
+
+- **Embedded Systems Intern** — Power Integrated Solutions, Trichy
+- **Pega Workflow Automation** — SmartBridge
+- **Data Analytics Intern** — Thiranex
+
+## ◈ CERTIFICATIONS & ACHIEVEMENTS
+
+- TCS iON Career Edge – Young Professional
+- Infosys Java Foundation
+- NPTEL – Introduction to Programming in C
+- Pega Workflow Automation
+- 🏆 First Place – Robotics Club Quiz Competition
+- 🚀 GenAI Hackathon – Semifinalist
+
+## ◈ CONNECT
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/thamarai-selvi-d-403ab2381/](https://www.linkedin.com/in/thamarai-selvi-d-403ab2381/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:thamaraiselvid14\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/thamaraiselvid14-design](https://github.com/thamaraiselvid14-design)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>🚀 Explore my complete portfolio:\</b>\<br/>
+&#x20; \<a href="[https://thamaraiselvid14-design.github.io/portfolio/](https://thamaraiselvid14-design.github.io/portfolio/)">thamaraiselvid14-design.github.io/portfolio/\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Engineering today for the technology of tomorrow.\</i>
+\</p>
