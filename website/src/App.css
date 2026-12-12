@@ -1331,3 +1331,401 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Academic Journey - Education */
+.education-history {
+  display: grid;
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.education-record {
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.education-record:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.education-record h3 {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.education-record p {
+  line-height: 1.6;
+}
+
+.education-record .education-footer {
+  margin-top: 12px;
+}
+
+/* ABOUT SECTION - SINGLE CARD */
+.about-grid-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-grid-single .about-main {
+  width: 100%;
+}
+
+/* SEPARATE EDUCATION SECTION */
+.education-section {
+  scroll-margin-top: 100px;
+}
+
+.education-history {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.education-record {
+  padding: 28px;
+  min-width: 0;
+  border: 1px solid rgba(90, 205, 255, 0.16);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.education-record:hover {
+  transform: translateY(-6px);
+  border-color: rgba(90, 220, 255, 0.55);
+}
+
+.education-record-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.education-number {
+  color: #55dfff;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.education-record h3 {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.education-record p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #a9b8d0;
+}
+
+.education-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.education-footer span {
+  color: #a9b8d0;
+  font-size: 0.85rem;
+}
+
+.education-footer strong {
+  color: #62e5ff;
+  font-size: 0.95rem;
+}
+
+/* EDUCATION CARDS ON SMALLER SCREENS */
+@media (max-width: 900px) {
+  .education-history {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .education-history {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .education-record {
+    padding: 22px;
+  }
+}
+
+/* ABOUT SECTION */
+.about-grid-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-grid-single .about-main {
+  width: 100%;
+}
+
+/* EDUCATION */
+.education-section {
+  scroll-margin-top: 100px;
+}
+
+.education-history {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.education-record {
+  padding: 28px;
+  min-width: 0;
+  border: 1px solid rgba(90, 205, 255, 0.16);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.education-record:hover {
+  transform: translateY(-6px);
+  border-color: rgba(90, 220, 255, 0.55);
+}
+
+.education-record-top,
+.education-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.education-record-top {
+  margin-bottom: 28px;
+}
+
+.education-number {
+  color: #55dfff;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.education-record h3 {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.education-record p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #a9b8d0;
+}
+
+.education-footer {
+  flex-wrap: wrap;
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.education-footer span {
+  color: #a9b8d0;
+  font-size: 0.85rem;
+}
+
+.education-footer strong {
+  color: #62e5ff;
+  font-size: 0.95rem;
+}
+
+/* SKILLS AND TECHNOLOGIES */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.skill-group {
+  padding: 28px;
+  border: 1px solid rgba(90, 205, 255, 0.16);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-group:hover {
+  transform: translateY(-5px);
+  border-color: rgba(90, 220, 255, 0.55);
+}
+
+.skill-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.skill-group-number {
+  color: #62e5ff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.skill-group-icon {
+  color: #8c83ff;
+  font-size: 1.6rem;
+}
+
+.skill-group h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.skill-tag {
+  display: inline-flex;
+  padding: 9px 13px;
+  border: 1px solid rgba(90, 205, 255, 0.2);
+  border-radius: 7px;
+  background: rgba(35, 75, 125, 0.18);
+  color: #c5d9ef;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  transition: all 0.25s ease;
+}
+
+.skill-tag:hover {
+  color: #65eaff;
+  border-color: #55dfff;
+  background: rgba(50, 160, 220, 0.12);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .education-history {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .education-history {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .education-record,
+  .skill-group {
+    padding: 22px;
+  }
+}
+
+/* =================================
+   SKILLS & TECHNOLOGIES
+================================= */
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.skill-group {
+  padding: 28px;
+  border: 1px solid rgba(130, 150, 255, 0.18);
+  border-radius: 18px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-group:hover {
+  transform: translateY(-5px);
+  border-color: rgba(130, 150, 255, 0.55);
+  box-shadow: 0 12px 35px rgba(90, 80, 220, 0.12);
+}
+
+.skill-group-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.skill-group .skill-number {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.skill-group .skill-symbol {
+  font-size: 1.4rem;
+  color: #9b8cff;
+}
+
+.skill-group h3 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.skill-group-description {
+  margin: 0 0 20px;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 13px;
+  border: 1px solid rgba(150, 160, 255, 0.2);
+  border-radius: 30px;
+  background: rgba(120, 130, 255, 0.08);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.skill-tag:hover {
+  background: rgba(120, 130, 255, 0.18);
+  border-color: rgba(150, 160, 255, 0.55);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-group {
+    padding: 22px;
+  }
+}

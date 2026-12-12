@@ -1,3 +1,4 @@
+
 import "./App.css";
 
 const base = import.meta.env.BASE_URL;
@@ -20,6 +21,7 @@ const projects = [
       "An intelligent drone landing-zone safety system that evaluates safe landing areas using computer vision.",
     tech: ["Python", "YOLO", "OpenCV", "Streamlit"],
     url: "https://github.com/thamaraiselvid14-design/AI-Drone-Landing-Zone-Safety",
+    liveUrl: "https://ai-drone-landing-zone-safety.onrender.com",
   },
   {
     number: "03",
@@ -107,14 +109,86 @@ const achievements = [
   },
 ];
 
-const skills = [
-  "Java",
-  "C",
-  "Embedded C",
-  "Digital Electronics",
-  "Control Systems",
-  "Embedded Systems",
-  "VLSI",
+const skillGroups = [
+  {
+    number: "01",
+    title: "Programming Languages",
+    description: "Programming languages used for development.",
+    skills: ["Java", "C", "Embedded C"],
+  },
+  {
+    number: "02",
+    title: "Electronics & Embedded Systems",
+    description: "Core electronics and hardware fundamentals.",
+    skills: [
+      "Digital Electronics",
+      "Control Systems",
+      "Microprocessors & Microcontrollers (8051 / Arduino Basics)",
+      "Embedded Systems Fundamentals",
+      "Interfacing Basics",
+      "VLSI Fundamentals",
+    ],
+  },
+  {
+    number: "03",
+    title: "Tools & Technologies",
+    description: "Development software and technical tools.",
+    skills: [
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "MATLAB (Basics)",
+      "Arduino IDE",
+      "Multisim / Proteus (Basics)",
+    ],
+  },
+  {
+    number: "04",
+    title: "Technical Concepts",
+    description: "Practical electronics and problem-solving concepts.",
+    skills: [
+      "Circuit Design",
+      "PCB Design Basics",
+      "IoT Fundamentals",
+      "Problem Solving",
+    ],
+  },
+  {
+    number: "05",
+    title: "Professional Skills",
+    description: "Skills that support teamwork and project execution.",
+    skills: [
+      "Leadership",
+      "Teamwork",
+      "Communication",
+      "Time Management",
+      "Adaptability",
+    ],
+  },
+];
+
+const education = [
+  {
+    level: "BACHELOR'S DEGREE",
+    title: "Electronics and Communication Engineering",
+    institution: "V.S.B. Engineering College, Karur",
+    period: "2025 — 2029",
+    result: "CGPA: 8.48",
+  },
+  {
+    level: "HIGHER SECONDARY / XII",
+    title: "Class XII",
+    institution: "Kalaimagal Matric Higher Secondary School, Namakkal",
+    period: "HSC",
+    result: "93.5%",
+  },
+  {
+    level: "SECONDARY / X",
+    title: "Class X",
+    institution: "Kalaimagal Matric Higher Secondary School, Namakkal",
+    period: "SSLC",
+    result: "88.4%",
+  },
 ];
 
 function SectionHeading({ eyebrow, title, description }) {
@@ -148,6 +222,7 @@ function ImageCard({ title, subtitle, file, folder }) {
         />
         <span className="image-open">VIEW ↗</span>
       </a>
+
       <div className="image-info">
         <h3>{title}</h3>
         <p>{subtitle}</p>
@@ -172,7 +247,11 @@ function App() {
         <div className="aurora aurora-two" />
         <div className="aurora aurora-three" />
 
-        <svg className="circuit-art" viewBox="0 0 1440 1100" preserveAspectRatio="none">
+        <svg
+          className="circuit-art"
+          viewBox="0 0 1440 1100"
+          preserveAspectRatio="none"
+        >
           <g className="circuit-lines">
             <path d="M0 170 H170 V250 H300 V330 H440" />
             <path d="M1440 210 H1280 V300 H1160 V390 H1030" />
@@ -197,12 +276,15 @@ function App() {
       <header className="site-header">
         <a className="brand" href="#home">
           <span className="brand-mark">TS</span>
-          <span>THAMARAI<span className="brand-dot">.</span></span>
+          <span>
+            THAMARAI<span className="brand-dot">.</span>
+          </span>
         </a>
 
         <nav className="main-nav">
           {[
             ["About", "about"],
+            ["Education", "education"],
             ["Skills", "skills"],
             ["Experience", "experience"],
             ["Projects", "projects"],
@@ -289,7 +371,7 @@ function App() {
           <div className="hero-bottom">
             <span>SCROLL TO EXPLORE</span>
             <span className="scroll-line" />
-            <span>01 / 08</span>
+            <span>01 / 09</span>
           </div>
         </section>
 
@@ -312,6 +394,7 @@ function App() {
           </div>
         </section>
 
+        {/* ABOUT */}
         <section className="content-section section-wrap" id="about">
           <SectionHeading
             eyebrow="01 / ABOUT ME"
@@ -319,7 +402,7 @@ function App() {
             description="A little about my journey, interests and direction."
           />
 
-          <div className="about-grid">
+          <div className="about-grid about-grid-single">
             <div className="about-main glass-panel">
               <span className="panel-index">PROFILE / 001</span>
               <h3>
@@ -340,43 +423,83 @@ function App() {
               </p>
               <div className="about-signature">THAMARAI SELVI D</div>
             </div>
-
-            <div className="education-card glass-panel">
-              <span className="panel-index">EDUCATION / 002</span>
-              <div className="education-icon">⌘</div>
-              <span className="small-label">BACHELOR'S DEGREE</span>
-              <h3>Electronics and Communication Engineering</h3>
-              <p>V.S.B. Engineering College, Karur</p>
-              <div className="education-footer">
-                <span>2025 — 2029</span>
-                <strong>CGPA: 8.48</strong>
-              </div>
-            </div>
           </div>
         </section>
 
-        <section className="content-section section-wrap" id="skills">
+        {/* EDUCATION */}
+        <section
+          className="content-section section-wrap education-section"
+          id="education"
+        >
           <SectionHeading
-            eyebrow="02 / TECHNICAL ARSENAL"
-            title="Skills & technologies."
-            description="Tools and concepts I am learning and working with."
+            eyebrow="02 / EDUCATION"
+            title="The academic journey."
+            description="My educational foundation and academic milestones."
           />
 
-          <div className="skills-grid">
-            {skills.map((skill, index) => (
-              <div className="skill-card glass-panel" key={skill}>
-                <span className="skill-number">0{index + 1}</span>
-                <span className="skill-symbol">✳</span>
-                <h3>{skill}</h3>
-                <span className="skill-line" />
-              </div>
+          <div className="education-history">
+            {education.map((item, index) => (
+              <article
+                className="education-record glass-panel"
+                key={item.level}
+              >
+                <div className="education-record-top">
+                  <span className="education-number">0{index + 1}</span>
+                  <span className="small-label">{item.level}</span>
+                </div>
+
+                <h3>{item.title}</h3>
+                <p>{item.institution}</p>
+
+                <div className="education-footer">
+                  <span>{item.period}</span>
+                  <strong>{item.result}</strong>
+                </div>
+              </article>
             ))}
           </div>
         </section>
 
+        {/* SKILLS */}
+        <section className="content-section section-wrap" id="skills">
+          <SectionHeading
+            eyebrow="03 / TECHNICAL ARSENAL"
+            title="Skills & technologies."
+            description="My programming, electronics, development tools and professional skills."
+          />
+
+          <div className="skill-groups">
+            {skillGroups.map((group) => (
+              <article
+                className="skill-group glass-panel"
+                key={group.number}
+              >
+                <div className="skill-group-top">
+                  <span className="skill-number">{group.number}</span>
+                  <span className="skill-symbol">✳</span>
+                </div>
+
+                <h3>{group.title}</h3>
+                <p className="skill-group-description">
+                  {group.description}
+                </p>
+
+                <div className="skill-tags">
+                  {group.skills.map((skill) => (
+                    <span className="skill-tag" key={skill}>
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* EXPERIENCE */}
         <section className="content-section section-wrap" id="experience">
           <SectionHeading
-            eyebrow="03 / EXPERIENCE"
+            eyebrow="04 / EXPERIENCE"
             title="Learning beyond classrooms."
             description="Internships and practical learning experiences."
           />
@@ -399,16 +522,20 @@ function App() {
           </div>
         </section>
 
+        {/* PROJECTS */}
         <section className="content-section section-wrap" id="projects">
           <SectionHeading
-            eyebrow="04 / SELECTED WORK"
+            eyebrow="05 / SELECTED WORK"
             title="Ideas made tangible."
             description="Projects that bring together technology, problem-solving and creativity."
           />
 
           <div className="projects-grid">
             {projects.map((project) => (
-              <article className="project-card glass-panel" key={project.number}>
+              <article
+                className="project-card glass-panel"
+                key={project.number}
+              >
                 <div className="project-top">
                   <span className="project-number">{project.number}</span>
                   <span className="project-category">{project.category}</span>
@@ -425,22 +552,35 @@ function App() {
                     <span key={tech}>{tech}</span>
                   ))}
                 </div>
-                <a
-                  className="project-link"
-                  href={project.url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  EXPLORE PROJECT <span>↗</span>
-                </a>
+                <div className="project-actions">
+                  <a
+                    className="project-link"
+                    href={project.url}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    EXPLORE PROJECT <span>↗</span>
+                  </a>
+                  {project.liveUrl && (
+                    <a
+                      className="project-link"
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      LIVE DEMO <span>↗</span>
+                    </a>
+                  )}
+                </div>
               </article>
             ))}
           </div>
         </section>
 
+        {/* CERTIFICATES */}
         <section className="content-section section-wrap" id="certificates">
           <SectionHeading
-            eyebrow="05 / CERTIFICATIONS"
+            eyebrow="06 / CERTIFICATIONS"
             title="Learning. Validated."
             description="Certificates representing my learning journey and skill development."
           />
@@ -458,16 +598,20 @@ function App() {
           </div>
         </section>
 
+        {/* ACHIEVEMENTS */}
         <section className="content-section section-wrap" id="achievements">
           <SectionHeading
-            eyebrow="06 / MILESTONES"
+            eyebrow="07 / MILESTONES"
             title="Moments that matter."
             description="A few milestones from competitions and technical activities."
           />
 
           <div className="achievement-grid">
             {achievements.map((achievement) => (
-              <article className="achievement-card glass-panel" key={achievement.title}>
+              <article
+                className="achievement-card glass-panel"
+                key={achievement.title}
+              >
                 <div className="achievement-icon">✦</div>
                 <span className="small-label">ACHIEVEMENT</span>
                 <h3>{achievement.title}</h3>
@@ -489,9 +633,10 @@ function App() {
           </div>
         </section>
 
+        {/* CONTACT */}
         <section className="contact-section section-wrap" id="contact">
           <div className="contact-panel">
-            <span className="section-eyebrow">07 / GET IN TOUCH</span>
+            <span className="section-eyebrow">08 / GET IN TOUCH</span>
             <h2>
               Let's build
               <br />
@@ -502,7 +647,10 @@ function App() {
               I'd love to connect.
             </p>
 
-            <a className="contact-email" href="mailto:thamaraiselvid14@gmail.com">
+            <a
+              className="contact-email"
+              href="mailto:thamaraiselvid14@gmail.com"
+            >
               thamaraiselvid14@gmail.com <span>↗</span>
             </a>
 
@@ -532,7 +680,9 @@ function App() {
       <footer className="site-footer">
         <a className="brand" href="#home">
           <span className="brand-mark">TS</span>
-          <span>THAMARAI<span className="brand-dot">.</span></span>
+          <span>
+            THAMARAI<span className="brand-dot">.</span>
+          </span>
         </a>
         <p>© 2026 Thamarai Selvi D. Designed with purpose.</p>
         <a href="#home">BACK TO TOP ↑</a>
